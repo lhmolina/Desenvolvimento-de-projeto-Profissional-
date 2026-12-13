@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title data-i18n="tituloPagina">Portfólio Molina — Lucas Molina</title>
+
+    <!--
+        ============================================================
+        PORTFÓLIO MOLINA — ARQUIVO HTML (com data-i18n)
+        ============================================================
+        Este é só o HTML. O visual fica no style.css
+        e as animações e cliques ficam no script.js.
+
+        Coloque os 3 arquivos na MESMA pasta no VS Code:
+            portfolio-molina.html
+            style.css
+            script.js
+
+        TRADUÇÃO (data-i18n):
+        Cada texto da página tem um data-i18n="nome".
+        No script.js, o dicionário "traducoes" usa o MESMO nome
+        em pt, es e en. Ao trocar o idioma no seletor do topo,
+        o JavaScript troca o texto de todos os elementos
+        que têm data-i18n.
+
+        COMO TROCAR OS LINKS E AS IMAGENS:
+        Use Ctrl + F, busque o texto e troque
+        SÓ o que está dentro das aspas do href ou do src.
+
+            FOTO DE PERFIL          -> nome da sua foto
+            SUA LOGO                -> nome da sua logo
+            QR CODE DO CURRÍCULO    -> nome do QR Code
+            LINK DO GMAIL           -> seu link de e-mail
+            LINK DO GITHUB          -> seu link do GitHub
+            LINK DO LINKEDIN        -> seu link do LinkedIn
+            LINK DO WHATSAPP        -> seu link do WhatsApp
+            LINK DO INSTAGRAM       -> seu link do Instagram
+
+        Exemplo:
+            <img src="FOTO DE PERFIL">
+            vira
+            <img src="minha-foto.jpg">
+        ============================================================
+    -->
+
+    <link rel="stylesheet" href="./style/style.css">
+
+    
+
+</head>
+
+<body>
+
+    <div class="background-container">
+
+        <!-- Vídeo de fundo -->
+        <video
+            class="background-video"
+            autoplay
+            muted
+            loop
+            playsinline
+        >
+            <source src="./mp4/Video Project 2.mp4" type="video/mp4">
+        </video>
+
+        <!-- Camada escura sobre o vídeo para melhorar a leitura -->
+        <div class="background-overlay"></div>
+
+    </div>
+
+    <!-- ==================================================== -->
+    <!-- TOPO / CABEÇALHO                                     -->
+    <!-- ==================================================== -->
+
+    <header class="topo">
+
+        <a class="logo" href="#apresentacao">
+
+            <img src="./img/logo-lm-branco-transparente.png" alt="Minha logo">
+
+            <span>Molina</span>
+
+        </a>
+
+        <nav class="menu" id="menu">
+
+            <a href="#apresentacao" data-i18n="navApresentacao">Apresentação</a>
+
+            <a href="#sobre" data-i18n="navSobre">Sobre mim</a>
+
+            <a href="#carreira" data-i18n="navCarreira">Minha carreira</a>
+
+            <a href="#projetos" data-i18n="navProjetos">Projetos</a>
+
+            <a href="#contatos" data-i18n="navContatos">Contatos</a>
+
+        </nav>
+
+        <div class="topo-acoes">
+
+            <button id="botao-tema" type="button" title="Tema claro / escuro">◐</button>
+
+            <select id="idioma" class="idioma" aria-label="Escolher idioma">
+                <option value="pt" selected>PT</option>
+                <option value="es">ES</option>
+                <option value="en">EN</option>
+            </select>
+
+            <button id="botao-menu" type="button" title="Abrir menu">☰</button>
+
+        </div>
+
+    </header>
+
+    <main>
+
+        <!-- ==================================================== -->
+        <!-- APRESENTAÇÃO                                         -->
+        <!-- ==================================================== -->
+
+        <section class="apresentacao" id="apresentacao">
+
+            <div class="apresentacao-texto">
+
+                <p class="rotulo animacao" style="--atraso: 0.05s" data-i18n="rotuloPortfolio">Portfólio profissional</p>
+
+                <h1>
+
+                    <span class="linha animacao" style="--atraso: 0.15s">
+                        <span class="laranja" data-i18n="tituloTransformando">Transformando</span>
+                    </span>
+
+                    <span class="linha animacao" style="--atraso: 0.15s">
+                        <span data-i18n="tituloIdeias" class="laranja">ideias</span> 
+                        <span class="laranja" data-i18n="tituloEm">em</span>
+                    </span>
+
+                    <span class="linha animacao brilho" style="--atraso: 0.45s" data-i18n="tituloEvolucao">evolução</span>
+
+                </h1>
+
+                <p class="subtitulo animacao" style="--atraso: 0.60s" data-i18n="subtitulo">
+                    Tecnologia, vendas e e-commerce. Construindo minha trajetória
+                    profissional através do aprendizado e da prática.
+                </p>
+
+                <div class="botoes animacao" style="--atraso: 0.75s">
+
+                    <a class="botao botao-principal" href="#projetos" data-i18n="botaoProjetos">Conhecer projetos</a>
+
+                    <a class="botao botao-secundario" href="#contatos" data-i18n="botaoContato">Falar comigo</a>
+
+                </div>
+
+            </div>
+
+            <div class="apresentacao-foto animacao-foto">
+
+                <img src="img/foto_logo_peito_direito.jpg" alt="Foto de Lucas Molina">
+
+            </div>
+
+        </section>
+
+        <!-- ==================================================== -->
+        <!-- ESTATÍSTICAS                                         -->
+        <!-- ==================================================== -->
+
+        <div class="estatisticas revelar">
+
+            <div>
+
+                <strong>3</strong>
+
+                <span data-i18n="estatAreas">áreas de atuação</span>
+
+            </div>
+
+            <div>
+
+                <strong>6</strong>
+
+                <span data-i18n="estatProjetos">projetos no portfólio</span>
+
+            </div>
+
+            <div>
+
+                <strong>7</strong>
+
+                <span data-i18n="estatFerramentas">ferramentas em uso</span>
+
+            </div>
+
+            <div>
+
+                <strong>2027</strong>
+
+                <span data-i18n="estatLogistica">Logística na UNIP</span>
+
+            </div>
+
+        </div>
+
+        <!-- ==================================================== -->
+        <!-- SOBRE MIM                                            -->
+        <!-- ==================================================== -->
+
+        <section class="secao revelar" id="sobre">
+
+            <p class="rotulo" data-i18n="sobreRotulo">Um pouco sobre mim</p>
+
+            <h2 data-i18n="sobreTitulo">Sobre mim</h2>
+
+            <div class="grade">
+
+                <article class="card">
+
+                    <span class="numero">01</span>
+
+                    <p class="rotulo" data-i18n="sobre1Rotulo">Minha trajetória</p>
+
+                    <h3 data-i18n="sobre1Titulo">Tudo começa com a vontade de evoluir.</h3>
+
+                    <p data-i18n="sobre1Texto">
+                        Prazer, sou Lucas Molina, tenho 20 anos e trabalho na área de
+                        e-commerce em São Paulo. Busco evoluir nas áreas de logística
+                        e vendas, enquanto desenvolvo novos conhecimentos e experiências.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="numero">02</span>
+
+                    <p class="rotulo" data-i18n="sobre2Rotulo">Minha evolução</p>
+
+                    <h3 data-i18n="sobre2Titulo">Sempre existe algo novo para construir.</h3>
+
+                    <p data-i18n="sobre2Texto">
+                        Estudo desenvolvimento de software no Instituto PROA, com foco
+                        em HTML, CSS e JavaScript. Gosto de testar ideias, criar projetos
+                        e explorar como a tecnologia pode transformar possibilidades em soluções.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="numero">03</span>
+
+                    <p class="rotulo" data-i18n="sobre3Rotulo">Meu objetivo</p>
+
+                    <h3 data-i18n="sobre3Titulo">Crescer em logística e em tecnologia.</h3>
+
+                    <p data-i18n="sobre3Texto">
+                        Estou inscrito no curso de Logística da UNIP (Vestibular 2027) e
+                        quero juntar a prática do e-commerce e da expedição com o que
+                        estou aprendendo em front-end.
+                    </p>
+
+                </article>
+
+                <article class="card">
+
+                    <span class="numero">04</span>
+
+                    <p class="rotulo" data-i18n="sobre4Rotulo">Como eu trabalho</p>
+
+                    <h3 data-i18n="sobre4Titulo">Organização, prática e aprendizado contínuo.</h3>
+
+                    <p data-i18n="sobre4Texto">
+                        Aprendo fazendo: separo, organizo e preparo produtos no dia a dia
+                        e, nos estudos, transformo o que aprendo em projetos reais de estudo.
+                    </p>
+
+                    <div class="chips">
+
+                        <span>E-commerce</span>
+
+                        <span data-i18n="chipExpedicao">Expedição</span>
+
+                        <span data-i18n="chipAtendimento">Atendimento</span>
+
+                        <span>Front-end</span>
+
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ==================================================== -->
+        <!-- FERRAMENTAS QUE USO                                  -->
+        <!-- ==================================================== -->
+
+        <section class="secao revelar" id="ferramentas">
+
+            <p class="rotulo" data-i18n="ferramentasRotulo">Meu ambiente de aprendizado</p>
+
+            <h2 data-i18n="ferramentasTitulo">Ferramentas que uso</h2>
+
+            <p class="descricao-secao" data-i18n="ferramentasDescricao">
+                Tecnologias e ferramentas que fazem parte da minha jornada de aprendizado.
+                A porcentagem é o quanto eu tenho de convicção em cada uma — e a barra
+                enche quando você rola até aqui.
+            </p>
+
+            <div class="habilidades">
+
+                <div class="habilidade" data-nivel="70">
+
+                    <span>HTML</span>
+
+                    <strong>0%</strong>
+
+                    <div class="barra">
+
+                        <div class="preenchimento"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="habilidade" data-nivel="60">
+
+                    <span>CSS</span>
+
+                    <strong>0%</strong>
+
+                    <div class="barra">
+
+                        <div class="preenchimento"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="habilidade" data-nivel="50">
+
+                    <span>JavaScript</span>
+
+                    <strong>0%</strong>
+
+                    <div class="barra">
+
+                        <div class="preenchimento"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="habilidade" data-nivel="60">
+
+                    <span>Figma</span>
+
+                    <strong>0%</strong>
+
+                    <div class="barra">
+
+                        <div class="preenchimento"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="habilidade" data-nivel="90">
+
+                    <span>ChatGPT</span>
+
+                    <strong>0%</strong>
+
+                    <div class="barra">
+
+                        <div class="preenchimento"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="habilidade" data-nivel="80">
+
+                    <span>Claude IA</span>
+
+                    <strong>0%</strong>
+
+                    <div class="barra">
+
+                        <div class="preenchimento"></div>
+
+                    </div>
+
+                </div>
+
+                <div class="habilidade" data-nivel="60">
+
+                    <span data-i18n="habilidadeAgentes">Agentes de IA</span>
+
+                    <strong>0%</strong>
+
+                    <div class="barra">
+
+                        <div class="preenchimento"></div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <p class="observacao" data-i18n="obsAgentes">
+                Agentes de IA em 60%: ainda estou aprendendo a desenvolver
+                com agentes de IA, como o Muse.
+            </p>
+
+        </section>
+
+        <!-- ==================================================== -->
+        <!-- ÁREAS DE ATUAÇÃO                                     -->
+        <!-- ==================================================== -->
+
+        <section class="secao revelar" id="areas">
+
+            <p class="rotulo" data-i18n="areasRotulo">Onde eu atuo</p>
+
+            <h2 data-i18n="areasTitulo">Áreas de atuação</h2>
+
+            <div class="grade">
+
+                <article class="card">
+
+                    <h3 data-i18n="area1Titulo">E-commerce e Logística</h3>
+
+                    <p data-i18n="area1Texto">Separação, organização e preparação de produtos, com a rotina de expedição do e-commerce.</p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3 data-i18n="area2Titulo">Vendas e Atendimento</h3>
+
+                    <p data-i18n="area2Texto">Atendimento, comunicação e atividades relacionadas a vendas.</p>
+
+                </article>
+
+                <article class="card">
+
+                    <h3 data-i18n="area3Titulo">Front-end e Tecnologia</h3>
+
+                    <p data-i18n="area3Texto">Desenvolvimento web em formação no Instituto PROA: HTML, CSS, JavaScript e Figma.</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ==================================================== -->
+        <!-- MINHA CARREIRA                                       -->
+        <!-- ==================================================== -->
+
+        <section class="secao revelar" id="carreira">
+
+            <p class="rotulo" data-i18n="carreiraRotulo">Experiências e aprendizado</p>
+
+            <h2 data-i18n="carreiraTitulo">Minha carreira</h2>
+
+            <ul class="linha-do-tempo">
+
+                <li>
+
+                    <span class="periodo" data-i18n="carreira1Periodo">2026 — Atual</span>
+
+                    <h3 data-i18n="carreira1Cargo">Auxiliar de e-commerce</h3>
+
+                    <p class="empresa">Dourado Importações e Exportação</p>
+
+                    <p data-i18n="carreira1Descricao">Atuação nas operações de e-commerce, separação, organização e preparação de produtos.</p>
+
+                </li>
+
+                <li>
+
+                    <span class="periodo">2026</span>
+
+                    <h3 data-i18n="carreira2Cargo">Consultor de vendas</h3>
+
+                    <p class="empresa">Almaviva</p>
+
+                    <p data-i18n="carreira2Descricao">Experiência com atendimento, comunicação e atividades relacionadas a vendas.</p>
+
+                </li>
+
+                <li>
+
+                    <span class="periodo">2024 — 2026</span>
+
+                    <h3 data-i18n="carreira3Cargo">Pizzaiolo</h3>
+
+                    <p class="empresa">Oba Pizza Express</p>
+
+                    <p data-i18n="carreira3Descricao">Atuação operacional, organização e trabalho em equipe.</p>
+
+                </li>
+
+                <li>
+
+                    <span class="periodo" data-i18n="carreira4Periodo">2026 — Em andamento</span>
+
+                    <h3 data-i18n="carreira4Cargo">Desenvolvimento de Software</h3>
+
+                    <p class="empresa">Instituto PROA</p>
+
+                    <p data-i18n="carreira4Descricao">Formação em desenvolvimento Front-End, com aprendizado em HTML, CSS e JavaScript, além de experiências que ampliam minha visão sobre o mercado de trabalho.</p>
+
+                </li>
+
+                <li>
+
+                    <span class="periodo" data-i18n="carreira5Periodo">2027 — Inscrito</span>
+
+                    <h3 data-i18n="carreira5Cargo">Logística</h3>
+
+                    <p class="empresa">UNIP</p>
+
+                    <p data-i18n="carreira5Descricao">Inscrição feita para o curso de Logística, Vestibular 2027.</p>
+
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- ==================================================== -->
+        <!-- PROJETOS                                             -->
+        <!-- ==================================================== -->
+
+        <section class="secao revelar" id="projetos">
+
+            <p class="rotulo" data-i18n="projetosRotulo">Criatividade e desenvolvimento</p>
+
+            <h2 data-i18n="projetosTitulo">Projetos</h2>
+
+            <div class="filtros">
+
+                <button class="ativo" type="button" data-filtro="todos" data-i18n="filtroTodos">Todos</button>
+
+                <button type="button" data-filtro="web">Web</button>
+
+                <button type="button" data-filtro="figma">Figma</button>
+
+                <button type="button" data-filtro="logistica" data-i18n="filtroLogistica">Logística (estudo)</button>
+
+            </div>
+
+            <div class="grade">
+
+                <article class="card projeto" data-tipo="web">
+
+                    <h3>Bolso Jovem</h3>
+
+                    <p data-i18n="projeto1Descricao">Organizador financeiro desenvolvido para auxiliar jovens na organização de suas finanças.</p>
+
+                    <span class="etiqueta" data-i18n="projeto1Etiqueta">Em desenvolvimento</span>
+
+                </article>
+
+                <article class="card projeto" data-tipo="web">
+
+                    <h3 data-i18n="projeto2Titulo">Meu primeiro portfólio</h3>
+
+                    <p data-i18n="projeto2Descricao">Projeto desenvolvido durante minha jornada de aprendizado em desenvolvimento web.</p>
+
+                    <span class="etiqueta">HTML • CSS • JavaScript</span>
+
+                </article>
+
+                <article class="card projeto" data-tipo="figma">
+
+                    <h3>Burger Experience</h3>
+
+                    <p data-i18n="projeto3Descricao">Protótipo visual desenvolvido no Figma, explorando efeitos e animações que simulam a construção de um hambúrguer.</p>
+
+                    <span class="etiqueta" data-i18n="projeto3Etiqueta">Desenvolvido no Figma</span>
+
+                </article>
+
+                <article class="card projeto" data-tipo="logistica">
+
+                    <h3 data-i18n="projeto6Titulo">Controle de Estoque</h3>
+
+                    <p data-i18n="projeto6Descricao">Projeto de estudo: entrada e saída de produtos, saldo atual e alerta quando o estoque fica baixo.</p>
+
+                    <span class="etiqueta" data-i18n="etiquetaEstudo">Projeto de estudo</span>
+
+                    <span class="etiqueta" data-i18n="etiquetaEstudo">Projeto em desenvolvimento</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- ==================================================== -->
+        <!-- CONTATOS + CRACHÁ ANIMADO                            -->
+        <!-- ==================================================== -->
+
+        <section class="secao revelar" id="contatos">
+
+            <p class="rotulo" data-i18n="contatosRotulo">Vamos conversar?</p>
+
+            <h2 data-i18n="contatosTitulo">Contatos</h2>
+
+            <div class="contatos-grade">
+
+                <div>
+
+                    <p class="descricao-secao" data-i18n="contatosDescricao">Estou disponível para conexões, oportunidades e novas experiências.</p>
+
+                    <div class="contatos-links">
+
+                        <a href="LINK DO GMAIL" target="_blank" style="  border: 2px solid #444444; border-radius: 18px;margin-top: 16px; padding: 10px 18px;">E-mail</a>
+
+                        <a href="LINK DO GITHUB" target="_blank"  style="  border: 2px solid #444444; border-radius: 18px;margin-top: 16px; padding: 10px 18px;">GitHub</a>
+
+                        <a href="LINK DO LINKEDIN" target="_blank"  style="  border: 2px solid #444444; border-radius: 18px;margin-top: 16px; padding: 10px 18px;">LinkedIn</a>
+
+                        <a href="LINK DO INSTAGRAM" target="_blank"  style="  border: 2px solid #444444; border-radius: 18px;margin-top: 16px; padding: 10px 18px;">Instagram</a>
+                        
+                        <a href="LINK DO WHATSAPP" target="_blank"  style="  border: 2px solid #444444; border-radius: 18px;margin-top: 16px; padding: 10px 18px;">WhatsApp</a>
+
+                    </div>
+
+
+                    <p class="observacao" data-i18n="contatosObsCracha">
+                        Ao lado está meu crachá: toque nele para virar e ver o QR Code.
+                        Por enquanto o QR é o do portfólio — quando o currículo em PDF
+                        estiver pronto, ele entra no lugar.
+                    </p>
+
+                </div>
+
+                <div>
+
+                    <div class="cracha" id="cracha" tabindex="0" title="Toque para virar o crachá">
+
+                        <div class="cracha-frente">
+
+                            <img class="foto" src="img/foto_logo_peito_direito.jpg" alt="Foto de Lucas Molina">
+
+                            <h3>Lucas Molina</h3>
+
+                            <p data-i18n="crachaCargo">E-commerce • Logística • Front-end</p>
+
+                            <p data-i18n="crachaCidade">São Paulo — SP, Brasil</p>
+
+                            <p class="disponivel" data-i18n="crachaDisponivel">● Disponível</p>
+
+                            <p>Dourado Importações e Exportação</p>
+
+                            <p data-i18n="crachaFormacao">Formação: Instituto PROA • UNIP Logística 2027</p>
+
+                            <div class="chips centralizar">
+
+                                <span>HTML</span>
+
+                                <span>CSS</span>
+
+                                <span>JavaScript</span>
+
+                                <span>Figma</span>
+
+                            </div>
+
+                        </div>
+
+                        <div class="cracha-verso">
+
+                            <p class="rotulo" data-i18n="crachaVersoRotulo">Meu currículo</p>
+
+                            <h3>QR Code</h3>
+
+                            <img class="qr" src="QR CODE DO CURRÍCULO" alt="QR Code para o currículo de Lucas Molina">
+
+                            <p data-i18n="crachaVersoTexto">Conheça minha trajetória</p>
+
+                            <p><strong data-i18n="crachaVersoMarca">MOLINA PORTFÓLIO</strong></p>
+
+                        </div>
+
+                    </div>
+
+                    <p class="dica-vire" data-i18n="crachaVirar">Toque no crachá para virar ↻</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        
+
+    </main>
+
+    <!-- ==================================================== -->
+    <!-- RODAPÉ                                               -->
+    <!-- ==================================================== -->
+
+    <footer>
+
+        <p data-i18n="rodape">© 2026 Molina. Desenvolvido com dedicação.</p>
+
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+
+</html>
