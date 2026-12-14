@@ -244,8 +244,8 @@ h3 {
 }
 
 .logo img {
-    width: 38px;
-    height: 38px;
+    width: 64px;
+    height: 64px;
     object-fit: contain;
     border-radius: 8px;
 }
@@ -783,18 +783,29 @@ main {
 }
 
 .cracha-frente {
-    position: absolute;
-    inset: 0;
-    padding: 24px;
+    padding: 0 0 24px;
     overflow: hidden;
-    background: #111111;
-    border: 1px solid #a855f7;
+    border: 2px solid #a855f7;
     border-radius: 20px;
-    text-align: center;
-    backface-visibility: hidden;
-    -webkit-backface-visibility: hidden;
-    transition: transform 0.7s ease;
 }
+
+.cracha-frente img.foto {
+    display: block;
+    width: 100%;
+    height: 280px;
+    margin: 0 0 16px;
+    object-fit: cover;
+    object-position: center top;
+    border-radius: 0;
+}
+
+.cracha-frente h3,
+.cracha-frente p,
+.cracha-frente .chips {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
 
 .cracha-verso {
     position: absolute;
@@ -811,26 +822,6 @@ main {
     transition: transform 0.7s ease;
 }
 
-.cracha-frente img.foto {
-    width: 130px;
-    height: 130px;
-    object-fit: cover;
-    background: #1a1a1a;
-    border-radius: 50%;
-}
-
-.cracha-frente h3 {
-    margin: 10px 0 2px;
-    color: #ffffff;
-    font-size: 22px;
-}
-
-.cracha-frente p {
-    margin: 3px 0;
-    color: #d1d5db;
-    font-size: 14px;
-}
-
 .cracha-verso img.qr {
     width: 190px;
     height: 190px;
@@ -845,6 +836,10 @@ main {
 
 .cracha.virado .cracha-verso {
     transform: rotateY(0);
+}
+
+#contatos .cracha {
+    margin-top: -110px;
 }
 
 .disponivel {
@@ -987,5 +982,11 @@ footer {
         border-radius: 12px;
     }
 
+}
+
+@media (max-width: 768px) {
+    #contatos .cracha {
+        margin-top: 24px;
+    }
 }
 
